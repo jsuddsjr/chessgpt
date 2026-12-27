@@ -361,14 +361,17 @@ files = [
 
 [[package]]
 name = "chess"
-version = "1.10.0"
-description = "A chess library with move generation and validation, Polyglot opening book probing, PGN reading and writing, Gaviota tablebase probing, Syzygy tablebase probing, and XBoard/UCI engine communication."
+version = "2.1.0"
+description = "A chess library with move generation and validation, PGN reading and writing, Polyglot opening book probing, Syzygy and ChessTB endgame tablebase probing, and UCI/XBoard engine communication."
 optional = false
-python-versions = ">=3.7"
+python-versions = ">=3.11"
 files = [
-    {file = "chess-1.10.0-py3-none-any.whl", hash = "sha256:48ff7c084a370811819cfc753c2ee159942356ada70824666bd01ee3fca170d0"},
-    {file = "chess-1.10.0.tar.gz", hash = "sha256:bccde105f54aa436e899f92b4ba953731c65012a863fd9235683d0e2863ccd54"},
+    {file = "chess-2.1.0-py3-none-any.whl", hash = "sha256:fbdb9b008e15525d47fd7fbdcd36c78df562899b80a4978439a7c29dc1b0ef39"},
+    {file = "chess-2.1.0.tar.gz", hash = "sha256:6ab7bbe593fd7a7462b51d2e929f40bc166727204875b3fcd02cbb4d7cd0e8ea"},
 ]
+
+[package.extras]
+lz4 = ["lz4 (>=4.0,<5)"]
 
 [[package]]
 name = "colorama"
@@ -1155,4 +1158,4 @@ multidict = ">=4.0"
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.11"
-content-hash = "08fe415d97819ff2bb3958319aebf889d58ac4290e0ad60f06e6678b11fd5690"
+content-hash = "e3a66fbc19c1786692bfcbabb13292c8a4a5533d7f73502d0b93ac47b563dfe1"
