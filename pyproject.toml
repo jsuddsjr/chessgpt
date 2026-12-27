@@ -8,7 +8,7 @@ readme = "README.md"
 
 [tool.poetry.dependencies]
 arcade = "^2.6.17"
-chess = "^1.10.0"
+chess = "^2.0.0"
 Django = "^4.2.5"
 django-ninja = "^0.22.2"
 mypy = "^1.5.1"
